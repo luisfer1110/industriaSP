@@ -1,0 +1,55 @@
+# General
+.DS_Store
+Thumbs.db
+*.log
+logs/
+coverage/
+# environment files
+.env
+.env.*
+
+# IDE / editor
+.vscode/
+.idea/
+*.iml
+*.swp
+
+# Temporary files
+**/.cache/
+
+# Node / JavaScript (frontend + backend)
+node_modules/
+dist/
+build/
+
+# Backend (NestJS)
+backend/node_modules/
+backend/dist/
+backend/logs/
+backend/.env
+backend/tsconfig.build.tsbuildinfo
+backend/uploads/
+
+# Frontend (Next.js)
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/.env*
+frontend/.vercel/
+frontend/coverage/
+
+# Flutter
+flutter_app/.dart_tool/
+flutter_app/.packages
+flutter_app/build/
+flutter_app/.flutter-plugins-dependencies
+flutter_app/.metadata
+# Android specific
+flutter_app/android/.gradle/
+flutter_app/android/local.properties
+flutter_app/android/app/.cxx/
+# iOS specific (if present)
+flutter_app/ios/Pods/
+
+# Misc
+**/*.tsbuildinfo

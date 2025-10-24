@@ -1,0 +1,5 @@
+# Control de acceso por ruta (GitHub/GitLab)
+# Requiere configuración en el repositorio remoto para aplicar protecciones de rama y revisiones obligatorias.
+
+# Equipo de diseño (placeholders) y administradores
+/diseño_pagina_principal/* @equipo-diseno @equipo-admin
